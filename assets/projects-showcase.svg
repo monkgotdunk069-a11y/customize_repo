@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370" role="img" aria-label="Featured repositories for monkgotdunk069-a11y">
+  <rect x="0.5" y="0.5" width="879" height="369" rx="12" fill="#0d1117" stroke="#2d3744" stroke-width="1" />
+  <text x="20" y="34" fill="#e6edf3" font-family="'Bricolage Grotesque', -apple-system, sans-serif" font-size="17" font-weight="600">Selected repositories</text>
+  <text x="860" y="34" text-anchor="end" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">github.com/monkgotdunk069-a11y</text>
+  
+      <g>
+        <rect x="18" y="54" width="412" height="88" rx="10" fill="#161b22" stroke="#2d3744" stroke-width="1" />
+        <text x="36" y="82" fill="#e6edf3" font-family="'Bricolage Grotesque', -apple-system, sans-serif" font-size="15" font-weight="600">deepfake_detection</text>
+        <text x="412" y="82" text-anchor="end" fill="#4cc3a6" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">★ 1</text>
+        <text x="36" y="105" fill="#8b949e" font-family="'DM Sans', -apple-system, sans-serif" font-size="12.2">Deep learning deepfake detection workflow with a live Vercel d…</text>
+        <circle cx="40" cy="124" r="3.5" fill="#da5b0b" />
+        <text x="50" y="128" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">Jupyter Notebook · Live demo</text>
+      </g>
+
+      <g>
+        <rect x="450" y="54" width="412" height="88" rx="10" fill="#161b22" stroke="#2d3744" stroke-width="1" />
+        <text x="468" y="82" fill="#e6edf3" font-family="'Bricolage Grotesque', -apple-system, sans-serif" font-size="15" font-weight="600">reinforcement_learning_cybers</text>
+        
+        <text x="468" y="105" fill="#8b949e" font-family="'DM Sans', -apple-system, sans-serif" font-size="12.2">Reinforcement learning experiments applied to cybersecurity de…</text>
+        <circle cx="472" cy="124" r="3.5" fill="#4b8bbe" />
+        <text x="482" y="128" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">Python</text>
+      </g>
+
+      <g>
+        <rect x="18" y="158" width="412" height="88" rx="10" fill="#161b22" stroke="#2d3744" stroke-width="1" />
+        <text x="36" y="186" fill="#e6edf3" font-family="'Bricolage Grotesque', -apple-system, sans-serif" font-size="15" font-weight="600">rag_webpage_</text>
+        
+        <text x="36" y="209" fill="#8b949e" font-family="'DM Sans', -apple-system, sans-serif" font-size="12.2">Retrieval-Augmented Generation pipeline indexing live web page…</text>
+        <circle cx="40" cy="228" r="3.5" fill="#4b8bbe" />
+        <text x="50" y="232" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">Python</text>
+      </g>
+
+      <g>
+        <rect x="450" y="158" width="412" height="88" rx="10" fill="#161b22" stroke="#2d3744" stroke-width="1" />
+        <text x="468" y="186" fill="#e6edf3" font-family="'Bricolage Grotesque', -apple-system, sans-serif" font-size="15" font-weight="600">fine_tunee</text>
+        
+        <text x="468" y="209" fill="#8b949e" font-family="'DM Sans', -apple-system, sans-serif" font-size="12.2">Model fine-tuning notebooks and training pipeline experiments.</text>
+        <circle cx="472" cy="228" r="3.5" fill="#da5b0b" />
+        <text x="482" y="232" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">Jupyter Notebook</text>
+      </g>
+
+      <g>
+        <rect x="18" y="262" width="412" height="88" rx="10" fill="#161b22" stroke="#2d3744" stroke-width="1" />
+        <text x="36" y="290" fill="#e6edf3" font-family="'Bricolage Grotesque', -apple-system, sans-serif" font-size="15" font-weight="600">crime_survillence</text>
+        <text x="412" y="290" text-anchor="end" fill="#4cc3a6" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">★ 1</text>
+        <text x="36" y="313" fill="#8b949e" font-family="'DM Sans', -apple-system, sans-serif" font-size="12.2">Computer vision surveillance anomaly analysis project.</text>
+        <circle cx="40" cy="332" r="3.5" fill="#da5b0b" />
+        <text x="50" y="336" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">Jupyter Notebook</text>
+      </g>
+
+      <g>
+        <rect x="450" y="262" width="412" height="88" rx="10" fill="#161b22" stroke="#2d3744" stroke-width="1" />
+        <text x="468" y="290" fill="#e6edf3" font-family="'Bricolage Grotesque', -apple-system, sans-serif" font-size="15" font-weight="600">MIT_BIH_CNN</text>
+        
+        <text x="468" y="313" fill="#8b949e" font-family="'DM Sans', -apple-system, sans-serif" font-size="12.2">Convolutional neural network classifier on MIT-BIH arrhythmia…</text>
+        <circle cx="472" cy="332" r="3.5" fill="#da5b0b" />
+        <text x="482" y="336" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">Jupyter Notebook</text>
+      </g>
+</svg>
